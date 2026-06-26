@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reaction Timer Lights</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <h1>Reaction Timer Lights</h1>
+        <p class="subtitle">Ten lights light up one at a time. Click the glowing light to stop it and record your reaction.</p>
+
+        <div class="status-panel">
+          <div class="status-line">
+            <span>Round</span>
+            <strong id="roundLabel">0 / 10</strong>
+          </div>
+          <div class="status-line">
+            <span>Last</span>
+            <strong id="timeLabel">--</strong>
+          </div>
+          <div class="status-line">
+            <span>Average</span>
+            <strong id="averageLabel">--</strong>
+          </div>
+        </div>
+
+        <div class="lights-grid" id="lightsGrid"></div>
+
+        <button id="actionButton" class="primary-button">Start Game</button>
+        <button id="resetButton" class="secondary-button">Reset</button>
+
+        <div class="notes">
+          <p>Click only the glowing light. Every correct hit moves to the next round.</p>
+          <p>After ten lights, your average reaction time appears.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
